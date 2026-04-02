@@ -1,0 +1,36 @@
+## Build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.suo
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.rsuser
+
+## Local databases
+*.db
+*.db-shm
+*.db-wal
+
+## Secrets (never commit)
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## User-specific
+*.swp
+*~
